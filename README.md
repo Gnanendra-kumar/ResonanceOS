@@ -2,11 +2,6 @@
 
 To get a active display of the OS:-
 
-clone the repo
-```
-git clone https://codeberg.org/SharvanCN/Resonance
-```
-
 Go to the repo
 ``` 
 cd Resonance 
